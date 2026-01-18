@@ -1,0 +1,18 @@
+[project]
+name = "curso-rag"
+version = "0.1.0"
+description = "Curso Bases de Datos Vectoriales y RAG para Aplicaciones de IA"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "chromadb>=1.4.1",
+    "dotenv>=0.9.9",
+    "matplotlib>=3.10.8",
+    "numpy>=2.4.1",
+    "perplexityai>=0.23.0",
+]
+
+[dependency-groups]
+dev = [
+    "ipykernel>=7.1.0",
+]
