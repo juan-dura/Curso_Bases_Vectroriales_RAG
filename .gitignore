@@ -14,3 +14,7 @@ PDFs+Bases+Vectoriales/
 
 # Virtual environments
 .venv
+
+# Carpetas de bases de datos
+db*/
+
